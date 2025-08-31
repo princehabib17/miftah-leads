@@ -1,0 +1,58 @@
+{
+  "name": "coldqualify",
+  "version": "1.0.0",
+  "description": "AI Lead Qualification App for GCC markets",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext js,jsx,ts,tsx",
+    "type-check": "tsc --noEmit",
+    "scrape": "node scrape_leads.js",
+    "scrape:leads": "node scrape_leads.js",
+    "scrape:enhanced": "node scrape_leads.js",
+    "scrape:specialized": "node scrape_specialized.js",
+    "scrape:all": "npm run scrape:enhanced && npm run scrape:specialized",
+    "clean:leads": "node clean_leads.js"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.8.1",
+    "axios": "^1.3.4",
+    "lucide-react": "^0.263.1",
+    "recharts": "^2.5.0",
+    "react-hook-form": "^7.43.5",
+    "react-dropzone": "^14.2.3",
+    "date-fns": "^2.29.3",
+    "clsx": "^1.2.1",
+    "tailwind-merge": "^1.13.2",
+    "playwright": "^1.40.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.28",
+    "@types/react-dom": "^18.0.11",
+    "@vitejs/plugin-react": "^3.1.0",
+    "autoprefixer": "^10.4.14",
+    "eslint": "^8.36.0",
+    "eslint-plugin-react": "^7.32.2",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "postcss": "^8.4.21",
+    "tailwindcss": "^3.2.7",
+    "typescript": "^4.9.5",
+    "vite": "^4.1.4"
+  },
+  "keywords": [
+    "ai",
+    "sales",
+    "lead-qualification",
+    "gcc",
+    "automation",
+    "voice-ai",
+    "web-scraping",
+    "playwright"
+  ],
+  "author": "ColdQualify Team",
+  "license": "MIT"
+}
